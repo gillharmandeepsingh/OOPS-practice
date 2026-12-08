@@ -12,8 +12,12 @@ class Student{
 };
 
 int main(){
-    Student s;
-    s.name="ABC";
-    s.rollno=101;
-    s.display();
+    Student s1;
+    s1.name="ABC";
+    s1.rollno=101;
+    Student *s2;
+    s2->name="XYZ";
+    s2->rollno=102;    
+    s1.display();
+    s2->display();
 }
